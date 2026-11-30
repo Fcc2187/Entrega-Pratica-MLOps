@@ -72,8 +72,8 @@ o carregamento seguro do artefato e o fluxo de validação e inferência da API:
 Clone o repositório e instale exatamente as dependências fixadas:
 
 ```powershell
-git clone --branch av2-p2 https://github.com/Fcc2187/AV1-Entrega-Pratica-MLOps.git
-cd AV1-Entrega-Pratica-MLOps
+git clone https://github.com/Fcc2187/Entrega-Pratica-MLOps.git
+cd Entrega-Pratica-MLOps
 uv sync --frozen --python 3.12
 ```
 
@@ -243,7 +243,7 @@ log](docs/av2-p1/log-format.md), o [guia de carga](docs/av2-p1/load.md) e o
 
 ## Monitoramento estatístico e drift (AV2 Parte 2)
 
-Na branch `av2-p2`, a Parte 2 acrescenta benchmark não paramétrico de latência (`p90`, `p95`, `p99`, verificação de SLA `p95 < 400 ms`, boxplot e gráfico de violino), submissão de conjuntos de Referência (`adult.data`) e Produção (`adult.test` com drift realista controlado) ao serviço BentoML, cálculo de **PSI** em `occupation` (com `null` explícito) e **KS** em `probability_above_50k`, além de dashboard interativo em Streamlit.
+A Parte 2 da AV2 acrescenta benchmark não paramétrico de latência (`p90`, `p95`, `p99`, verificação de SLA `p95 < 400 ms`, boxplot e gráfico de violino), submissão de conjuntos de Referência (`adult.data`) e Produção (`adult.test` com drift realista controlado) ao serviço BentoML, cálculo de **PSI** em `occupation` (com `null` explícito) e **KS** em `probability_above_50k`, além de dashboard interativo em Streamlit.
 
 Com o serviço rodando na porta `3000`:
 
